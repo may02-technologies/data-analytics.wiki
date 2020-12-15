@@ -14,6 +14,6 @@ cloud provider
 
 https://public.tableau.com/profile/yuchen.chen#!/vizhome/TopCloudProvidersin2020_16060642312340/TopCloudProviders
 
-NBA injury reports
+NBA injury
 
 https://public.tableau.com/profile/yuchen.chen#!/vizhome/NBAInjuryReportAnalysis2019-2020/Dashboard1?publish=yes
