@@ -16,9 +16,13 @@ https://public.tableau.com/profile/yuchen.chen#!/vizhome/TopCloudProvidersin2020
 
 NBA injury
 
-https://public.tableau.com/profile/yuchen.chen#!/vizhome/NBAInjuryReportAnalysis2019-2020/Dashboard1?publish=yes
+https://public.tableau.com/profile/yuchen.chen#!/vizhome/NBAInjuryReportAnalysis2019-2020/Dashboard1
 
 airbnb trend
 
-https://public.tableau.com/profile/yuchen.chen#!/vizhome/AirbnbDashboard_16097463030800/Dashboard1?publish=yes
+https://public.tableau.com/profile/yuchen.chen#!/vizhome/AirbnbDashboard_16097463030800/Dashboard1
+
+sydney real estate
+
+https://public.tableau.com/profile/sahithi8587#!/vizhome/RealEstateSydneySuburbsAnalysis_16110549576540/SydneyRealEstateStatistics
 
