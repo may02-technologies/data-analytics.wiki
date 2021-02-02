@@ -17,3 +17,8 @@ https://public.tableau.com/profile/yuchen.chen#!/vizhome/TopCloudProvidersin2020
 NBA injury
 
 https://public.tableau.com/profile/yuchen.chen#!/vizhome/NBAInjuryReportAnalysis2019-2020/Dashboard1?publish=yes
+
+airbnb trend
+
+https://public.tableau.com/profile/yuchen.chen#!/vizhome/AirbnbDashboard_16097463030800/Dashboard1?publish=yes
+
